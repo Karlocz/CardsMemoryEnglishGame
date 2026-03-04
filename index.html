@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Vocabulary Memory Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>English Vocabulary Memory</h1>
+        <p class="subtitle">Match each English word with its meaning.</p>
+      </header>
+
+      <section class="controls" aria-label="Game controls">
+        <label for="difficulty">Difficulty:</label>
+        <select id="difficulty">
+          <option value="6">Easy (6 pairs)</option>
+          <option value="8" selected>Medium (8 pairs)</option>
+          <option value="10">Hard (10 pairs)</option>
+        </select>
+        <button id="new-game">New Game</button>
+      </section>
+
+      <section class="stats" aria-live="polite">
+        <div><strong>Moves:</strong> <span id="moves">0</span></div>
+        <div><strong>Matches:</strong> <span id="matches">0</span></div>
+        <div><strong>Time:</strong> <span id="time">00:00</span></div>
+      </section>
+
+      <section id="game-board" class="board" aria-label="Vocabulary cards"></section>
+
+      <section class="learning-panel" aria-live="polite">
+        <h2>Learning Tip</h2>
+        <p id="tip">Say the word aloud before flipping the card.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
